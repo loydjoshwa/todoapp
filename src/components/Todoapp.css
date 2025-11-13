@@ -1,0 +1,46 @@
+.container{
+    background-color: rgb(195, 190, 190);
+    border-radius: 5px;
+}
+
+
+.text-danger{
+    text-align: center;
+    
+}
+.btn-primary{
+  margin-right: 25px;
+  padding: 10px 20px;
+}
+.col{
+    height: 50px;
+    border: 2px solid rgb(186, 186, 231);
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+    border-radius: 5px;
+    
+}
+.inputbox{
+    width: 80%;
+    border-radius: 3px;
+    margin-left: 8px;
+    color: red;
+    font-size: larger;
+    font-weight: bolder;
+}
+.lists{
+    border: 2px solid ;
+    color: red;
+    font-size: larger;
+    font-weight: bolder;
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 10px;
+}
+.btn-danger{
+    padding:8px 10px
+}
+
+
